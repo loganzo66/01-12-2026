@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        //1
+
+        let phones = [
+            '590.423.4568',
+            '650.124.7234',
+            '650.507.9879',
+            '011.44.1343.529268',
+            '011.44.1344.478968',
+            '011.44.1644.429267',
+            '11.44.1343.52',
+            '11.44.1643.52'
+        ];
+
+        for (let i = 0; i < phones.length; i++) {
+            let Index = phones[i].lastIndexOf('.');
+            phones[i] = phones[i].slice(0, Index + 2) + '****';
+        }
+
+        console.log(phones);
+
+
+
+        //2
+        let phones1 = [
+            '4000 0012 0056 9499',
+            '4000 0013 5456 7379',
+            '4000 0014 1456 9869',
+            '4000 0015 3466 7859',
+            '4000 0016 3556 6899',
+            '4000 0017 4456 4699'
+        ];
+
+        let res = [];
+
+        for (let i = 0; i < phones1.length; i++) {
+            let item = phones1[i];
+
+            let start = item.slice(0, 4);
+            let end = item.slice(-4);
+
+            res.push(start + '*****' + end);
+        }
+
+        console.log(res);
+
+
+
+
+        //4 
+        function kingSayd(string) {
+            let prefix = 'Король сказал:';
+
+            if (string.startsWith(prefix)) {
+                console.log(string);
+            } else {
+                console.log(prefix + ' ' + string);
+            }
+        }
+
+
+        kingSayd('сегодня хорошая погода');
+        kingSayd('Король сказал: JS крутой язык');
+
+
+
+
+    </script>
+</body>
+
+</html>
